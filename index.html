@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Para ti, Yanara 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffffee;
+      border-radius: 20px;
+      max-width: 900px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "❤";
+      position: absolute;
+      font-size: 180px;
+      color: rgba(255, 192, 203, 0.3);
+      right: -20px;
+      top: -40px;
+      pointer-events: none;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+    }
+
+    header h2 {
+      font-size: 1.1rem;
+      font-weight: 400;
+      color: #666;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .photo {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .message {
+      background: #fff7fb;
+      border-radius: 16px;
+      padding: 16px 18px;
+      border: 1px solid #ffd1eb;
+      margin-bottom: 18px;
+      font-size: 0.96rem;
+      line-height: 1.5;
+    }
+
+    .message strong {
+      font-size: 1.05rem;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 8px;
+    }
+
+    .footer span {
+      font-weight: 600;
+    }
+
+    .heart-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: none;
+      font-size: 0.95rem;
+      cursor: pointer;
+      background: #ff4b8b;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 75, 139, 0.5);
+      transition: transform 0.15s.ease, box-shadow 0.15s ease;
+    }
+
+    .heart-btn:active {
+      transform: scale(0.95);
+      box-shadow: 0 4px 10px rgba(255, 75, 139, 0.5);
+    }
+
+    .heart {
+      display: inline-block;
+      margin-left: 6px;
+      transition: transform 0.2s ease;
+    }
+
+    .heart-beat {
+      transform: scale(1.4);
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 18px;
+      }
+
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      .gallery {
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Feliz cumpleaños, Yanara 🎂💘</h1>
+      <h2>Esta página es solo para ti, porque eres lo mejor que me ha pasado.</h2>
+    </header>
+
+    <p class="subtitle">
+      Mira estas fotos con calma… Cada una tiene un momento que atesoro contigo.  
+      Gracias por hacer mi vida más bonita solo con existir. 💑
+    </p>
+
+    <!-- GALERÍA DE 6 FOTOS SIN TÍTULOS -->
+    <section class="gallery">
+      <div class="photo">
+        <img src="foto1.jpg" alt="Nosotros 1" />
+      </div>
+      <div class="photo">
+        <img src="foto2.jpg" alt="Nosotros 2" />
+      </div>
+      <div class="photo">
+        <img src="foto3.jpg" alt="Nosotros 3" />
+      </div>
+      <div class="photo">
+        <img src="foto4.jpg" alt="Nosotros 4" />
+      </div>
+      <div class="photo">
+        <img src="foto5.jpg" alt="Nosotros 5" />
+      </div>
+      <div class="photo">
+        <img src="foto6.jpg" alt="Nosotros 6" />
+      </div>
+    </section>
+
+    <!-- MENSAJE ROMÁNTICO PARA YANARA -->
+    <section class="message">
+      <strong>Para ti, Yanara 💌</strong>
+      <p>
+        Hoy no solo cumples un año más, también se cumple un año más de que el mundo
+        tiene la suerte de tenerte en él… y yo tengo la suerte de caminar a tu lado.
+      </p>
+      <p>
+        Cuando miro estas fotos veo mucho más que momentos bonitos: veo a la persona
+        que me hace sentir paz, que me hace reír incluso en mis días malos, y que
+        convirtió lo cotidiano en algo especial solo con estar ahí.
+      </p>
+      <p>
+        Gracias por tu paciencia, por tu cariño, por tus abrazos que arreglan días
+        enteros, y por elegir quedarte conmigo incluso cuando no soy perfecto.
+        Prometo seguir cuidándote, escuchándote y amándote en cada detalle, en cada
+        plan loco y en cada tarde tranquila juntos.
+      </p>
+      <p>
+        No sé qué nos espera más adelante, pero sí sé que quiero seguir viviéndolo
+        contigo. Porque si estás tú, todo vale la pena.  
+        Te amo más de lo que estas palabras pueden decir. 💞
+      </p>
+    </section>
+
+    <div style="text-align:center;">
+      <button class="heart-btn" onclick="makeHeartBeat()">
+        Haz clic si tú también me amas
+        <span id="heart" class="heart">❤️</span>
+      </button>
+    </div>
+
+    <p class="footer">
+      Hecho con mucho amor por <span>Diego</span> para <span>Yanara</span>.
+    </p>
+  </div>
+
+  <script>
+    function makeHeartBeat() {
+      const heart = document.getElementById("heart");
+      heart.classList.add("heart-beat");
+      setTimeout(() => {
+        heart.classList.remove("heart-beat");
+      }, 250);
+      alert("Yo te amo más 😘");
+    }
+  </script>
+</body>
+</html>
